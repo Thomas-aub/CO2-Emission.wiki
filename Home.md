@@ -92,12 +92,6 @@ L'architecture repose sur :
 - [🧭 Nominatim - Conversion GPS/Adresse et Auto-Complétion](https://nominatim.openstreetmap.org/ui/search.html)
 
 
-
-
-## 📅 [**Historique des Réunions**](https://forge.univ-lyon1.fr/mif10-grp7-2024/co2_emission/-/wikis/home/R%C3%A9unions)  
-
-## 🔍 [Démo](https://forge.univ-lyon1.fr/mif10-grp7-2024/co2_emission/-/wikis/home/D%C3%A9monstration)
-
 📌 Lien du sujet : [M1 IF10 - 2024](https://forge.univ-lyon1.fr/m1if10/2024)  
 
 
